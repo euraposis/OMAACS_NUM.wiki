@@ -28,8 +28,8 @@ typedef struct ode{
 where propagator and left_hand_side are
 
 ``` cpp
-typedef void(left_hand_side)(void*, void*, double t);
+typedef void(left_hand_side)(void* result, void* state, double t);
 
-typedef void(propagator)(void*, void*, void*, double);
+typedef void(propagator)(void* result, void* state, void* dx, double dt);
 
 ```
