@@ -14,7 +14,7 @@ where f is the left hand site of the ode.
 
 The propagator is defines
 
-$$ x_1 + x_2 = propagator(x_1, x_2) $$
+$$ x_1 + x_2 * dt = propagator(x_1, x_2, dt) $$
 
 ```cpp
 typedef struct ode{
