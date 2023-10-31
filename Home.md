@@ -15,3 +15,21 @@ where f is the left hand site of the ode.
 The propagator is defines
 
 $$ x_1 + x_2 = propagator(x_1, x_2) $$
+
+```cpp
+typedef struct ode{
+  void* state;
+  left_hand_side* lhs_pointer;
+  propagator* propagator;
+  unsigned int state_size;
+} ode;
+```
+
+where propagator and left_hand_side are
+
+``` cpp
+typedef void(left_hand_side)(void*, void*, double t);
+
+typedef void(propagator)(void*, void*, void*, double);
+
+```
